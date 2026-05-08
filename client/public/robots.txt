@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+Disallow: /__manus__/
+
+Sitemap: https://www.esgiot.com/sitemap.xml
