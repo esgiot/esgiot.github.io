@@ -95,16 +95,16 @@ export default function About() {
 
       {/* Hero Section */}
       <section className="relative pt-32 pb-20 px-4 sm:px-6 lg:px-8 overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-br from-blue-600 via-blue-700 to-indigo-800" />
+        <div className="absolute inset-0 bg-gradient-to-br from-gray-800 via-gray-700 to-gray-900" />
         <div className="absolute inset-0 opacity-10">
           <div className="absolute top-20 left-10 w-72 h-72 bg-white rounded-full blur-3xl" />
-          <div className="absolute bottom-20 right-10 w-96 h-96 bg-cyan-400 rounded-full blur-3xl" />
+          <div className="absolute bottom-20 right-10 w-96 h-96 bg-gray-400 rounded-full blur-3xl" />
         </div>
         
         <div className="relative max-w-4xl mx-auto text-center">
           <motion.div {...fadeInUp}>
             <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm rounded-full px-4 py-2 mb-8">
-              <Sparkles className="w-4 h-4 text-cyan-400" />
+              <Sparkles className="w-4 h-4 text-gray-400" />
               <span className="text-sm text-white/80 font-medium">{t("Hong Kong ICT Leader", "香港ICT领军企业", "香港ICT領軍企業")}</span>
             </div>
           </motion.div>
@@ -118,7 +118,7 @@ export default function About() {
           </motion.h1>
           
           <motion.div 
-            className="w-24 h-1 bg-gradient-to-r from-cyan-400 to-blue-400 rounded-full mx-auto mb-8"
+            className="w-24 h-1 bg-gradient-to-r from-gray-400 to-gray-500 rounded-full mx-auto mb-8"
             {...fadeInUp}
             transition={{ delay: 0.2 }}
           />
@@ -366,10 +366,10 @@ export default function About() {
 
       {/* Service Mission */}
       <section className="relative py-20 px-4 sm:px-6 lg:px-8 overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-br from-blue-600 via-indigo-700 to-purple-800" />
+        <div className="absolute inset-0 bg-gradient-to-br from-gray-800 via-gray-700 to-gray-900" />
         <div className="absolute inset-0 opacity-10">
           <div className="absolute top-0 left-1/4 w-96 h-96 bg-white rounded-full blur-3xl" />
-          <div className="absolute bottom-0 right-1/4 w-80 h-80 bg-cyan-400 rounded-full blur-3xl" />
+          <div className="absolute bottom-0 right-1/4 w-80 h-80 bg-gray-400 rounded-full blur-3xl" />
         </div>
         
         <div className="relative max-w-4xl mx-auto text-center">
@@ -382,7 +382,7 @@ export default function About() {
             <h2 className="text-3xl sm:text-4xl font-bold text-white mb-6">
               {t("Service Mission", "服务宗旨", "服務宗旨")}
             </h2>
-            <div className="w-16 h-1 bg-gradient-to-r from-cyan-400 to-blue-400 rounded-full mx-auto mb-8" />
+            <div className="w-16 h-1 bg-gradient-to-r from-gray-400 to-gray-500 rounded-full mx-auto mb-8" />
           </motion.div>
           
           <motion.p 
@@ -408,7 +408,6 @@ export default function About() {
           >
             {[
               { value: "100%", label: t("Customer Satisfaction", "客户满意度", "客戶滿意度") },
-              { value: "24/7", label: t("Technical Support", "技术支持", "技術支持") },
               { value: "99.9%", label: t("Service Uptime", "服务可用性", "服務可用性") },
             ].map((item, idx) => (
               <div key={idx} className="bg-white/10 backdrop-blur-sm rounded-xl px-6 py-4">
